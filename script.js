@@ -42,6 +42,7 @@ const Graph = new ForceGraph(graphBox)
     return '#4ade80';
   })
   .linkColor(() => '#64748b')
+  .linkLabel(link =>`Трафик: ${link.traffic}`)
   .linkWidth(link =>{
     if (link.traffic===0){
       return 1;
