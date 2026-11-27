@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Монитор сети</title>
+
+  <!-- Подключаем наш файл со стилями -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Подключаем библиотеку графа из интернета -->
+  <script src="https://cdn.jsdelivr.net/npm/force-graph"></script>
+</head>
+<body>
+
+  <!-- 1. Пустая коробка, куда JS нарисует граф -->
+  <div id="graph"></div>
+
+  <!-- 2. Плавающая панель с интерфейсом -->
+  <div class="panel">
+    <h3>Сеть контейнеров</h3>
+    <p>Узлов на экране: <span id="counter">0</span></p>
+    <p>Связей на экране: <span id="count">0</span></p>
+    <button id="filter-btn">Только проблемные</button>
+    <button id="links-btn">Скрыть связи</button>
+    <button id="traf-btn">Только с трафиком</button>
+    
+    
+  </div>
+
+  <!-- Подключаем наш JS в самом конце, когда кнопка и счётчик уже созданы -->
+  <script src="script.js"></script>
+</body>
+</html>
